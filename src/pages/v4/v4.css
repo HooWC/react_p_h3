@@ -1,0 +1,46 @@
+.v4 {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  
+  .add-task {
+    margin: 20px 0;
+  }
+  
+  .add-task input, .add-task select {
+    padding: 8px;
+    margin-right: 5px;
+  }
+  
+  .filters button {
+    margin: 5px;
+    padding: 6px 12px;
+  }
+  
+  .task-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .task-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .task-list li.done span {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  .task-list button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    cursor: pointer;
+  }
+  
